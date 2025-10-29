@@ -1,0 +1,43 @@
+name: limaroti2ikan
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: '>=3.9.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  http: ^1.2.1
+  shared_preferences: ^2.2.3
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_native_splash: ^2.4.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - asset/images/5roti2ikanmain.png 
+    - asset/images/5roti2ikanapp.png
+    - asset/images/5roti2ikanlogo.png 
+
+flutter_native_splash:
+  color: "#008080"
+  image: asset/images/5roti2ikanapp.png 
+  android_gravity: center
+  ios_content_mode: center
+  web: false
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "asset/images/5roti2ikanlogo.png" 
+  min_sdk_android: 21
